@@ -1,0 +1,22 @@
+# Core deep learning
+# NOTE: For GPU inference install the CUDA wheel instead:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.2.0,<3.0.0
+
+# HuggingFace ecosystem
+transformers>=4.45.0
+accelerate>=0.30.0
+huggingface-hub>=0.23.0
+
+# Qwen2-VL image/video processing utilities
+qwen-vl-utils>=0.0.8
+
+# Image processing
+Pillow>=10.0.0
+torchvision>=0.17.0
+
+# Optional: quantization (4-bit / 8-bit, requires CUDA)
+bitsandbytes>=0.43.0
+
+# Optional: Flash Attention 2 for faster inference (not on PyPI)
+# pip install flash-attn --no-build-isolation
